@@ -1,0 +1,12 @@
+# Set default behavior to automatically normalize line endings.
+* text=auto
+
+# Ensure Python files use LF line endings on checkout/commit
+*.py text eol=lf
+
+# Common text configurations
+*.md text
+*.ini text
+*.json text
+.gitignore text
+.gitattributes text
